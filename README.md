@@ -89,14 +89,14 @@ It demonstrates the practical use of HTML, CSS, and JavaScript in developing an 
 Passionate about creating interactive websites and exploring new technologies.
 
 </div>
-
+LOCALHOST - https://my-html-project-opal.vercel.app
 ---
 
 <div align="center">
 
 ### ⭐ Like This Project?
 
-LOCALHOST - 
+
 
 **Made with ❤️ by Manideep**
 
